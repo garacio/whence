@@ -1,0 +1,8 @@
+/target/
+/BRIEF.md
+/.aws/
+/.claude/settings.local.json
+/.codex/hooks.json
+/.whence/*
+!/.whence/turns/
+__pycache__/
